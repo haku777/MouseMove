@@ -1,0 +1,14 @@
+G:\Archivos\NET\MouseMove\MouseMove\bin\Debug\net8.0\MouseMove.exe
+G:\Archivos\NET\MouseMove\MouseMove\bin\Debug\net8.0\MouseMove.deps.json
+G:\Archivos\NET\MouseMove\MouseMove\bin\Debug\net8.0\MouseMove.runtimeconfig.json
+G:\Archivos\NET\MouseMove\MouseMove\bin\Debug\net8.0\MouseMove.dll
+G:\Archivos\NET\MouseMove\MouseMove\bin\Debug\net8.0\MouseMove.pdb
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.GeneratedMSBuildEditorConfig.editorconfig
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.AssemblyInfoInputs.cache
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.AssemblyInfo.cs
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.csproj.CoreCompileInputs.cache
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.dll
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\refint\MouseMove.dll
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.pdb
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\MouseMove.genruntimeconfig.cache
+G:\Archivos\NET\MouseMove\MouseMove\obj\Debug\net8.0\ref\MouseMove.dll
